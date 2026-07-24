@@ -46,3 +46,38 @@ Vite/Webpack – Build tools and bundlers
 Interview Definition
 
 A frontend framework is a software framework that provides reusable components, libraries, and tools to build interactive, responsive, and maintainable user interfaces for web applications. It simplifies development, improves code organization, and enhances application performance.
+# Initialize repository
+git init
+
+# Clone repository
+git clone <repository-url>
+
+# Check status
+git status
+
+# Add all files
+git add .
+
+# Commit changes
+git commit -m "Initial commit"
+
+# Create branch
+git branch feature-login
+
+# Switch branch
+git checkout feature-login
+
+# Create and switch branch
+git checkout -b feature-login
+
+# Merge branch
+git merge feature-login
+
+# Push changes
+git push origin main
+
+# Pull latest changes
+git pull origin main
+
+# View commit history
+git log --oneline
